@@ -1,0 +1,5 @@
+_raw/
+_build/
+_verify/
+.DS_Store
+Thumbs.db
